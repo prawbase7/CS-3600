@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prabesh Tamang - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+    }
+    .container {
+      width: 80%;
+      margin: auto;
+      overflow: hidden;
+    }
+    h1, h2, h3 {
+      margin-bottom: 20px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .card img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .about-img {
+      max-width: 200px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 20px;
+    }
+    .skills-list {
+      list-style: square;
+      columns: 2;
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: #fff;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Prabesh Tamang</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <!-- Profile Image -->
+    <img src="7F28FCEE-274D-4398-AD99-79FA12F92A98_1_105_c.jpeg" alt="Prabesh Tamang Profile Picture" class="about-img">
+    <p>Hello! My name is <strong>Prabesh Tamang</strong>. I am currently studying <strong>Computer Science</strong> at the <strong>University of Idaho</strong>, with the long-term goal of becoming a <strong>Backend Software Engineer</strong>.</p>
+    <p>I have a strong interest in designing efficient systems, problem-solving, and applying software engineering principles to real-world challenges. I enjoy building games, working with deep learning techniques, and creating useful applications that make everyday tasks easier.</p>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <img src="game-project.jpg" alt="Game Design Project">
+        <h3>Game Design (Software Engineering Class)</h3>
+        <p>Developed a <strong>battle-style game</strong> for a software engineering course. The game focused on teamwork, modular design, and implementing engaging player mechanics while practicing professional development processes.</p>
+      </div>
+      <div class="card">
+        <img src="budget-website.jpg" alt="Budget Management Website">
+        <h3>Website Development for Budget Management</h3>
+        <p><strong>Ongoing project:</strong> Building a website to help users <strong>track expenses, manage savings, and visualize budgets</strong>. Focused on integrating clean UI design and practical tools for financial planning.</p>
+      </div>
+      <div class="card">
+        <img src="deep-learning.jpg" alt="Deep Learning Research Project">
+        <h3>Uncertainty Quantification for Deep Learning</h3>
+        <p><strong>Ongoing research project:</strong> Exploring <strong>uncertainty quantification techniques</strong> in deep learning models to improve reliability and decision-making in AI-driven systems.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="container">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>C++</li>
+      <li>Python</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Software Design & Architecture</li>
+      <li>Game Development</li>
+      <li>Unity & Unreal Engine</li>
+      <li>Documentation & Technical Writing</li>
+      <li>Version Control (Git/GitHub)</li>
+      <li>Database Management (SQL)</li>
+      <li>Deep Learning & AI Concepts</li>
+      <li>Problem-Solving & Algorithms</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p>You can reach me at: <strong>tama7651@vandals.uidaho.edu</strong></p>
+    <p>Or connect on <a href="#">LinkedIn</a> | <a href="https://github.com/prawbase7">GitHub</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Prabesh Tamang | Portfolio</p>
+  </footer>
+
+</body>
+</html>
